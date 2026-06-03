@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Double Battery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img src="logo.png" alt="Double Battery" />
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="products-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span class="current">Products</span>
+      </div>
+      <h1 class="page-hero-title">Our <span>Product</span> Range</h1>
+      <p class="page-hero-sub">From compact consumer cells to heavy-duty industrial packs — engineered for every application, built to last.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="section" style="background:var(--light);">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <span class="filter-label">Filter:</span>
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="lithium">Lithium-Ion</button>
+      <button class="filter-btn" data-filter="industrial">Industrial</button>
+      <button class="filter-btn" data-filter="automotive">Automotive</button>
+      <button class="filter-btn" data-filter="solar">Solar Storage</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="productsGrid">
+
+      <!-- Lithium-Ion -->
+      <div class="product-card" data-category="lithium">
+        <span class="product-badge-new">Best Seller</span>
+        <div class="product-img">🔋</div>
+        <div class="product-body">
+          <div class="product-category">Lithium-Ion</div>
+          <div class="product-name">DB Pro 5000mAh</div>
+          <p class="product-desc">Compact yet powerful for smartphones, tablets, and portable electronics with 18W fast-charge support and USB-C PD.</p>
+          <div class="product-specs">
+            <span class="spec-chip">5000 mAh</span>
+            <span class="spec-chip">18W Fast Charge</span>
+            <span class="spec-chip">IP67</span>
+            <span class="spec-chip">1000+ Cycles</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$49<small>.99</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="lithium">
+        <div class="product-img">⚡</div>
+        <div class="product-body">
+          <div class="product-category">Lithium-Ion</div>
+          <div class="product-name">DB Slim 10000mAh</div>
+          <p class="product-desc">Ultra-slim power bank with dual-output ports. Perfect for travel, work, and everyday carry.</p>
+          <div class="product-specs">
+            <span class="spec-chip">10000 mAh</span>
+            <span class="spec-chip">Dual Output</span>
+            <span class="spec-chip">120g</span>
+            <span class="spec-chip">USB-C PD</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$79<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="lithium">
+        <span class="product-badge-new">New</span>
+        <div class="product-img">🔌</div>
+        <div class="product-body">
+          <div class="product-category">Lithium-Ion</div>
+          <div class="product-name">DB Max 20000mAh</div>
+          <p class="product-desc">High-capacity portable charger for laptops, tablets, and multiple devices simultaneously with 65W PD output.</p>
+          <div class="product-specs">
+            <span class="spec-chip">20000 mAh</span>
+            <span class="spec-chip">65W PD</span>
+            <span class="spec-chip">3 Ports</span>
+            <span class="spec-chip">LCD Display</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$119<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <!-- Industrial -->
+      <div class="product-card" data-category="industrial">
+        <div class="product-img">🏭</div>
+        <div class="product-body">
+          <div class="product-category">Industrial</div>
+          <div class="product-name">DB Industrial 100Ah</div>
+          <p class="product-desc">Heavy-duty deep-cycle battery engineered for solar systems, UPS, and industrial backup power with 10-year design life.</p>
+          <div class="product-specs">
+            <span class="spec-chip">100 Ah</span>
+            <span class="spec-chip">Deep Cycle</span>
+            <span class="spec-chip">Solar Ready</span>
+            <span class="spec-chip">10yr Life</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$299<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="industrial">
+        <span class="product-badge-new">Popular</span>
+        <div class="product-img">⚙️</div>
+        <div class="product-body">
+          <div class="product-category">Industrial</div>
+          <div class="product-name">DB Industrial 200Ah</div>
+          <p class="product-desc">Scalable rack-mount lithium battery system for data centres, telecom towers, and off-grid power stations.</p>
+          <div class="product-specs">
+            <span class="spec-chip">200 Ah</span>
+            <span class="spec-chip">Rack Mount</span>
+            <span class="spec-chip">BMS Included</span>
+            <span class="spec-chip">Stackable</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$549<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <!-- Automotive -->
+      <div class="product-card" data-category="automotive">
+        <span class="product-badge-new">New</span>
+        <div class="product-img">🚗</div>
+        <div class="product-body">
+          <div class="product-category">Automotive</div>
+          <div class="product-name">DB AutoPower AGM</div>
+          <p class="product-desc">AGM technology for reliable cold-cranking performance and vibration resistance in all vehicle types including start-stop.</p>
+          <div class="product-specs">
+            <span class="spec-chip">650 CCA</span>
+            <span class="spec-chip">AGM</span>
+            <span class="spec-chip">Maintenance Free</span>
+            <span class="spec-chip">Start-Stop</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$149<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="automotive">
+        <div class="product-img">🚚</div>
+        <div class="product-body">
+          <div class="product-category">Automotive</div>
+          <div class="product-name">DB Truck Pro 180Ah</div>
+          <p class="product-desc">High-capacity dual-purpose battery for heavy commercial vehicles, RVs, and marine applications.</p>
+          <div class="product-specs">
+            <span class="spec-chip">180 Ah</span>
+            <span class="spec-chip">900 CCA</span>
+            <span class="spec-chip">Dual Purpose</span>
+            <span class="spec-chip">Marine Grade</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$219<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <!-- Solar -->
+      <div class="product-card" data-category="solar">
+        <span class="product-badge-new">New</span>
+        <div class="product-img">☀️</div>
+        <div class="product-body">
+          <div class="product-category">Solar Storage</div>
+          <div class="product-name">DB SolarPack 5kWh</div>
+          <p class="product-desc">All-in-one home energy storage system compatible with all major solar inverters. Safe LiFePO4 chemistry.</p>
+          <div class="product-specs">
+            <span class="spec-chip">5 kWh</span>
+            <span class="spec-chip">LiFePO4</span>
+            <span class="spec-chip">Wall Mount</span>
+            <span class="spec-chip">6000 Cycles</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$1,899<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="solar">
+        <div class="product-img">🌞</div>
+        <div class="product-body">
+          <div class="product-category">Solar Storage</div>
+          <div class="product-name">DB SolarPack 10kWh</div>
+          <p class="product-desc">Commercial-grade solar energy storage for businesses and large residential properties with smart monitoring.</p>
+          <div class="product-specs">
+            <span class="spec-chip">10 kWh</span>
+            <span class="spec-chip">LiFePO4</span>
+            <span class="spec-chip">App Monitor</span>
+            <span class="spec-chip">Modular</span>
+          </div>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">$3,499<small>.00</small></div>
+          <a href="contact.html" class="btn-sm btn-sm-orange">Get Quote</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SPECS COMPARISON -->
+<section class="section" style="background:var(--white);">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:48px;">
+      <div class="badge">Compare</div>
+      <h2 class="section-title">Why Double Battery <span>Stands Out</span></h2>
+    </div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%; border-collapse:collapse; font-family:'Montserrat',sans-serif; font-size:14px;">
+        <thead>
+          <tr style="background:var(--dark); color:var(--white);">
+            <th style="padding:16px 20px; text-align:left; font-weight:700; border-radius:12px 0 0 0;">Feature</th>
+            <th style="padding:16px 20px; text-align:center; font-weight:700; color:var(--orange);">Double Battery</th>
+            <th style="padding:16px 20px; text-align:center; font-weight:700; border-radius:0 12px 0 0;">Industry Standard</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border); background:var(--light);">
+            <td style="padding:14px 20px; font-weight:600;">Cycle Life</td>
+            <td style="padding:14px 20px; text-align:center; font-weight:700; color:var(--orange);">1000+ cycles</td>
+            <td style="padding:14px 20px; text-align:center; color:var(--gray);">500–700 cycles</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:14px 20px; font-weight:600;">Capacity Retention</td>
+            <td style="padding:14px 20px; text-align:center; font-weight:700; color:var(--orange);">&gt;80% at 1000 cycles</td>
+            <td style="padding:14px 20px; text-align:center; color:var(--gray);">~70% at 500 cycles</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border); background:var(--light);">
+            <td style="padding:14px 20px; font-weight:600;">Operating Temperature</td>
+            <td style="padding:14px 20px; text-align:center; font-weight:700; color:var(--orange);">-20°C to 60°C</td>
+            <td style="padding:14px 20px; text-align:center; color:var(--gray);">0°C to 45°C</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:14px 20px; font-weight:600;">Warranty</td>
+            <td style="padding:14px 20px; text-align:center; font-weight:700; color:var(--orange);">2 Years</td>
+            <td style="padding:14px 20px; text-align:center; color:var(--gray);">1 Year</td>
+          </tr>
+          <tr style="background:var(--light);">
+            <td style="padding:14px 20px; font-weight:600; border-radius:0 0 0 12px;">Certifications</td>
+            <td style="padding:14px 20px; text-align:center; font-weight:700; color:var(--orange);">ISO, CE, RoHS, UN38.3</td>
+            <td style="padding:14px 20px; text-align:center; color:var(--gray); border-radius:0 0 12px 0;">CE only</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container cta-inner">
+    <div class="badge">Custom Orders Welcome</div>
+    <h2 class="cta-title">Need a <span>Custom</span> Solution?</h2>
+    <p class="cta-sub">We offer OEM, custom capacity, and bulk order options for businesses and distributors worldwide.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+      <a href="about.html" class="btn btn-outline">Learn About Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Double Battery" />
+        <p>Delivering reliable, high-performance energy solutions to homes, businesses, and industries worldwide since 2009.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn">𝕏</a>
+          <a href="#" class="social-btn">in</a>
+          <a href="#" class="social-btn">f</a>
+          <a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#team">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">News</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Products</div>
+        <ul class="footer-links">
+          <li><a href="products.html">Lithium-Ion</a></li>
+          <li><a href="products.html">Industrial</a></li>
+          <li><a href="products.html">Automotive</a></li>
+          <li><a href="products.html">Solar Storage</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Support</div>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Technical Docs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <span>Double Battery</span>. All rights reserved.</p>
+      <ul class="footer-bottom-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
